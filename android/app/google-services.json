@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "483848597195",
+    "project_id": "fit-events-app",
+    "storage_bucket": "fit-events-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483848597195:android:b01314458efd5ed0f5354e",
+        "android_client_info": {
+          "package_name": "com.example.fit_events_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-enH2LK6pyH2-RBJ7YAU3WglRE3ouCyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
